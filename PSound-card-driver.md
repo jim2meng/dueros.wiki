@@ -2,11 +2,11 @@
 ##  1. 系统配置与驱动安装
 step 1. 把ReSpeaker 2-Mics Pi HAT插入到Raspberry Pi
 
-把 ReSpeaker 2-Mics Pi HAT 插入到 Raspberry Pi, 确保插入Raspberry Pi的时候针脚对齐。
+把 PSound Card 2-Mics Pi HAT 插入到 Raspberry Pi, 确保插入Raspberry Pi的时候针脚对齐。
 
 Note
 
-不要在上电的时候，热插拔ReSpeaker 2-Mics Pi HAT.
+不要在上电的时候，热插拔PSound Card 2-Mics Pi HAT.
 
 ## step 2. 烧录系统，登陆，换源
 
@@ -26,8 +26,9 @@ deb http://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/ stretch main non-free
 
 deb-src http://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/ stretch main non-free contrib
 
-step 3. 驱动下载并安装 运行下面命令
+## step 3. 驱动下载并安装 运行下面命令
 
+  PSound Card 完全兼容respeaker 驱动，安装respeaker 驱动。
 sudo apt-get update
 
 sudo apt-get upgrade
