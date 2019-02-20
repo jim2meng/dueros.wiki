@@ -1,6 +1,6 @@
 # PSound card 2-Mics Pi HAT
 #  1. 系统配置与驱动安装
-## step 1. 把ReSpeaker 2-Mics Pi HAT插入到Raspberry Pi
+## step 1. 把PSound Card 2-Mics Pi HAT插入到Raspberry Pi
 
 把 PSound Card 2-Mics Pi HAT 插入到 Raspberry Pi, 确保插入Raspberry Pi的时候针脚对齐。
 
@@ -12,11 +12,11 @@ Note
 
 因为当前的Pi内核目前不支持wm8960编解码器，所以我们需要手动构建。
 
-1.    确保您正在您的Pi上运行最新的Raspbian操作系统（debian 9）。 （更新于2018.06.27），您可以用etcher进行系统烧录
+1. 确保您正在您的Pi上运行最新的Raspbian操作系统（debian 9）。 （更新于2018.06.27），您可以用etcher进行系统烧录
 
-2.    您可以用 VNC或者PUTTY连接树莓派，但之前请配置好wifi
+2. 您可以用 VNC或者PUTTY连接树莓派，但之前请配置好wifi
 
-3.    在安装驱动之前，请根据以下流程切换源到清华。
+3. 在安装驱动之前，请根据以下流程切换源到清华。
 
 pi@raspberrypi ~ $ sudo nano /etc/apt/sources.list
 
