@@ -1,5 +1,5 @@
-PSound card 2-Mics Pi HAT
-1. 系统配置与驱动安装
+# PSound card 2-Mics Pi HAT
+##  1. 系统配置与驱动安装
 step 1. 把ReSpeaker 2-Mics Pi HAT插入到Raspberry Pi
 
 把 ReSpeaker 2-Mics Pi HAT 插入到 Raspberry Pi, 确保插入Raspberry Pi的时候针脚对齐。
@@ -8,7 +8,7 @@ Note
 
 不要在上电的时候，热插拔ReSpeaker 2-Mics Pi HAT.
 
-step 2. 烧录系统，登陆，换源
+## step 2. 烧录系统，登陆，换源
 
 因为当前的Pi内核目前不支持wm8960编解码器，所以我们需要手动构建。
 
@@ -40,7 +40,7 @@ sudo ./install.sh #安装声卡驱动
 
 reboot  #重启
 
-step 4. 检查声卡名称是否与源代码seeed-voicecard相匹配.
+## step 4. 检查声卡名称是否与源代码seeed-voicecard相匹配.
 
 pi@raspberrypi:~/seeed-voicecard $ aplay -l
 
