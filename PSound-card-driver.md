@@ -28,9 +28,6 @@ deb-src http://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/ stretch main non-
 
 ## step 3. 驱动下载并安装 运行下面命令
 
-  PSound Card 完全兼容respeaker 驱动，安装respeaker 驱动。
-sudo apt-get update
-
 sudo apt-get upgrade
 
 git clone https://github.com/respeaker/seeed-voicecard.git
