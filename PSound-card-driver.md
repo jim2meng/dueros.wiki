@@ -103,3 +103,21 @@ $ sudo apt update
 $ sudo apt install audacity
 
 $ audacity                      // 运行 audacity
+
+# 3. 安装python和虚拟环境
+
+这样是是为了隔离SDK与系统Python包关系。
+
+pi@raspberrypi:~ $ cd /home/pi
+
+pi@raspberrypi:~ $ git clone https://github.com/respeaker/mic_hat.git
+
+pi@raspberrypi:~ $ cd /home/pi/mics_hat
+
+pi@raspberrypi:~/mics_hat $ sudo apt install python-virtualenv          # 安装 python2 虚拟环境工具
+
+pi@raspberrypi:~/mics_hat $ virtualenv --system-site-packages ~/env     # 建立虚拟环境，命名位env,放在~目录下
+
+pi@raspberrypi:~/mics_hat $ source ~/env/bin/activate                   # 激活虚拟环境
+
+(env) pi@raspberrypi:~/mics_hat $ pip install spidev gpiozero           # 安装需要的工具包
