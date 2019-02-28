@@ -47,13 +47,13 @@ pi@raspberrypi:~ $ source ~/env/bin/activate                    # 激活Python�
 
 (env) pi@raspberrypi: ~/voice-engine/examples $ nano kws_doa.py
 
-step 2. 修改kws_doa.py的第14-21行，以适应 2-Mics：
+## step 2. 修改kws_doa.py的第14-21行，以适应 2-Mics：
 
 {G%$0L`P8V5$}H8O~YKH)ZL.png
 
 然后保存退出。
 
-step 3. 运行
+## step 3. 运行
 
 在虚拟环境下运行 python kws_doa.py。请用 snowboy 来唤醒，我们就可以看到方位的信息。
 
