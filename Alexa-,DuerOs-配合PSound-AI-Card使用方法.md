@@ -1,20 +1,39 @@
 由于国内登录不上 Google Assisant ，所以使用在国内能连接的 Alexa 和 百度 DuerOs 作为语音引擎，开发出能让大多数人使用的语音互动系统。注意：以下我们使用百度语音识别。
 
-# 1. 配置和DOA测试
+# 1. 安装python和虚拟环境
+
+这样是是为了隔离SDK与系统Python包关系。
+
+pi@raspberrypi:~ $ cd /home/pi
+
+pi@raspberrypi:~ $ git clone https://github.com/respeaker/4mics_hat.git
+
+pi@raspberrypi:~ $ cd /home/pi/4mics_hat
+
+pi@raspberrypi:~/mics_hat $ sudo apt install python-virtualenv          # 安装 python2 虚拟环境工具
+
+pi@raspberrypi:~/mics_hat $ virtualenv --system-site-packages ~/env     # 建立虚拟环境，命名位env,放在~目录下
+
+pi@raspberrypi:~/mics_hat $ source ~/env/bin/activate                   # 激活虚拟环境
+
+(env) pi@raspberrypi:~/mics_hat $ pip install spidev gpiozero           # 安装需要的工具包
+
+
+# 2. 配置和DOA测试
 
 ## step 1. 配置 Voice engine
 
 pi@raspberrypi:~ $ source ~/env/bin/activate                    # 激活Python虚拟环境, 如果已经激活，调到下一步。
 
-(env) pi@raspberrypi:~ $ cd ~/mic_hat
+(env) pi@raspberrypi:~ $ cd ~/4mics_hat
 
-(env) pi@raspberrypi:~/mic_hat $ sudo apt install libatlas-base-dev     # 安装 snowboy dependencies
+(env) pi@raspberrypi:~/4mics_hat $ sudo apt install libatlas-base-dev     # 安装 snowboy dependencies
 
-(env) pi@raspberrypi:~/mic_hat $ sudo apt install python-pyaudio        #安装pyaudio音频处理包
+(env) pi@raspberrypi:~/4mics_hat $ sudo apt install python-pyaudio        #安装pyaudio音频处理包
 
-(env) pi@raspberrypi:~/mic_hat $ pip install ./snowboy*.whl             # 安装 snowboy for KWS
+(env) pi@raspberrypi:~/4mics_hat $ pip install ./snowboy*.whl             # 安装 snowboy for KWS
 
-(env) pi@raspberrypi:~/mic_hat $ pip install ./webrtc*.whl              # 安装 webrtc for DoA
+(env) pi@raspberrypi:~/4mics_hat $ pip install ./webrtc*.whl              # 安装 webrtc for DoA
 
 (env) pi@raspberrypi:~ $ cd ~/
 
@@ -42,7 +61,7 @@ step 3. 运行
 
 退出：Ctrl+Z
 
-# 2. 百度中文语音互动或者alexa英文语音互动
+# 3. 百度中文语音互动或者alexa英文语音互动
 
 ## step 1. 配置和安装相关依赖
 
