@@ -110,9 +110,9 @@ $ audacity                      // 运行 audacity
 
 pi@raspberrypi:~ $ cd /home/pi
 
-pi@raspberrypi:~ $ git clone https://github.com/respeaker/mic_hat.git
+pi@raspberrypi:~ $ git clone https://github.com/respeaker/4mics_hat.git
 
-pi@raspberrypi:~ $ cd /home/pi/mics_hat
+pi@raspberrypi:~ $ cd /home/pi/4mics_hat
 
 pi@raspberrypi:~/mics_hat $ sudo apt install python-virtualenv          # 安装 python2 虚拟环境工具
 
