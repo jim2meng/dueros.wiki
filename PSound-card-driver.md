@@ -94,9 +94,10 @@ pi@raspberrypi:~/seeed-voicecard $
 
 step 1. 录播测试 可以用arecord录制，然后用aplay播放：(不要忘记插耳机或者喇叭):
 
-arecord -f cd -Dhw:1 | aplay -Dhw:1
+arecord -f S16_LE -r 16000 record.wav        #开始录音,停止录音按CTRL+C
+aplay record.wav                             #播放录制的声音 
 
-也可以通过audacity软件测试。打开Audacity后，选择 AC108和2通道 作为输入，bcm2835 alsa: - (hw：0，0) 作为输出来测试：
+也可以通过audacity软件测试。打开Audacity后，选择 seeed-2mic-voicecard和2通道 作为输入，seeed-2mic-voicecard 作为输出来测试：
 
 $ sudo apt update
 
