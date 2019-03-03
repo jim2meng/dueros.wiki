@@ -12,9 +12,9 @@ pi@raspberrypi:~ $ cd /home/pi/4mics_hat
 
 pi@raspberrypi:~/4mics_hat $ sudo apt install python-virtualenv          # 安装 python2 虚拟环境工具
 
-pi@raspberrypi:~/4mics_hat $ virtualenv --system-site-packages \~/env     # 建立虚拟环境，命名位env,放在~目录下
+pi@raspberrypi:~/4mics_hat $ virtualenv --system-site-packages \~/env     # 建立虚拟环境，命名位env,放在\~目录下
 
-pi@raspberrypi:~/4mics_hat $ source ~/env/bin/activate                   # 激活虚拟环境
+pi@raspberrypi:~/4mics_hat $ source \~/env/bin/activate                   # 激活虚拟环境
 
 (env) pi@raspberrypi:~/4mics_hat $ pip install spidev gpiozero           # 安装需要的工具包
 
