@@ -127,7 +127,7 @@ G{8]NUC)Q7_QAIE53C(DU$1.png
 
 (env) pi@raspberrypi:~/respeaker_v2_eval/alexa $  python ns_kws_doa_alexa.py
 
-我们会在终端看到很多 debug 的消息. 当我们看到 status code: 204 的时候, 请说 hey yahboom来唤醒 respeaker。接下来 respeaker 上的 led 灯亮起来, 我们可以跟他对话, 比如问，"谁是最帅的?" 或者 "播放刘德华的男人哭吧哭吧不是罪"。小伙伴，尽情的 High 起来吧。
+我们会在终端看到很多 debug 的消息. 当我们看到 status code: 204 的时候, 请说 '小度小度'来唤醒 respeaker。接下来 PSound AI Card 上的 led 灯亮起来, 我们可以跟他对话, 比如问，"谁是最帅的?" 或者 "播放刘德华的男人哭吧哭吧不是罪"。小伙伴，尽情的 High 起来吧。
 
 1[5U]M5%W@KAS({SQN{MI8K.png
 
