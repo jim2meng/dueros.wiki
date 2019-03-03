@@ -57,7 +57,7 @@ pi@raspberrypi:~ $ source ~/env/bin/activate                    # 激活Python�
 
 在虚拟环境下运行 python kws_doa.py。请用 snowboy 来唤醒，我们就可以看到方位的信息。
 
- AWXUS%0T[@X9PD~E`EZWI]S.png
+ ![](http://ota.51chuanbo.vip/2mic-kws_doa_test.png)
 
 退出：Ctrl+Z
 
