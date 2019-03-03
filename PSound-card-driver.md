@@ -8,23 +8,13 @@ Note
 
 不要在上电的时候，热插拔PSound Card 2-Mics Pi HAT.
 
-## step 2. 烧录系统，登陆，换源
+## step 2. 烧录系统，登陆
 
 因为当前的Pi内核目前不支持wm8960编解码器，所以我们需要手动构建。
 
 1. 确保您正在您的Pi上运行最新的Raspbian操作系统（debian 9）。 （更新于2018.06.27），您可以用etcher进行系统烧录
 
 2. 您可以用 VNC或者PUTTY连接树莓派，但之前请配置好wifi
-
-3. 在安装驱动之前，请根据以下流程切换源到清华。
-
-pi@raspberrypi ~ $ sudo nano /etc/apt/sources.list
-
-用#注释掉原文件内容，用以下内容取代：
-
-deb http://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/ stretch main non-free contrib
-
-deb-src http://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/ stretch main non-free contrib
 
 ## step 3. 驱动下载并安装 运行下面命令
 
