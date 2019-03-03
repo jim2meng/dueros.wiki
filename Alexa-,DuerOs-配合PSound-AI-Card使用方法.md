@@ -49,7 +49,7 @@ pi@raspberrypi:~ $ source ~/env/bin/activate                    # 激活Python�
 
 ## step 2. 修改kws_doa.py的第14-21行，以适应 2-Mics：
 
-{G%$0L`P8V5$}H8O~YKH)ZL.png
+![](http://ota.51chuanbo.vip/2mic-kws_doa.png)
 
 然后保存退出。
 
