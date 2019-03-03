@@ -102,7 +102,7 @@ $ audacity                      // 运行 audacity
 
 pi@raspberrypi:~ $ sudo apt install python-virtualenv          # 安装 python2 虚拟环境工具
 
-pi@raspberrypi:~ $ virtualenv --system-site-packages  ~/env    # 建立虚拟环境，命名位env,放在~目录下
+pi@raspberrypi:~ $ virtualenv --system-site-packages  ~ /env    # 建立虚拟环境，命名位env,放在~目录下
 
 pi@raspberrypi:~ $ source ~/env/bin/activate                   # 激活虚拟环境
 
