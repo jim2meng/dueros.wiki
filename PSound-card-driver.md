@@ -100,10 +100,10 @@ $ audacity                      // 运行 audacity
 
 这样是是为了隔离SDK与系统Python包关系。
 
-pi@raspberrypi:~ $ sudo apt install python-virtualenv          # 安装 python2 虚拟环境工具
+pi@raspberrypi:~ $ sudo apt install python-virtualenv           #安装 python2 虚拟环境工具
 
-pi@raspberrypi:~ $ virtualenv --system-site-packages  \~/env    # 建立虚拟环境，命名env,放在~ 目录下
+pi@raspberrypi:~ $ virtualenv --system-site-packages  \~/env    #建立虚拟环境，命名env,放在~ 目录下
 
-pi@raspberrypi:~ $ source ~/env/bin/activate                   # 激活虚拟环境
+pi@raspberrypi:~ $ source ~/env/bin/activate                    #激活虚拟环境
 
-(env) pi@raspberrypi: $ pip install spidev gpiozero            # 安装需要的工具包
+(env) pi@raspberrypi: $ pip install spidev gpiozero             #安装需要的工具包
