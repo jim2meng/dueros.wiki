@@ -85,6 +85,13 @@ pi@raspberrypi:~ $ source ~/env/bin/activate                  # 激活虚拟环�
 
 (env) pi@raspberrypi:~/avs $ pip install tornado
 
+ 在虚拟环境下，默认python版本为2.7，如果pip install tornado报'tornado requires Python '>= 3.5' but the running Python is 2.7.13',  安装tornado后，运行dueros-auth如果报错，请先卸载tornado，再安装
+
+(env) pi@raspberrypi:~/avs $ pip uninstall tornado
+
+(env) pi@raspberrypi:~/avs $ pip install tornado
+
+
 ## step 2. 取得授权
 
 在终端运行 运行 dueros-auth 获取百度的授权(alexa方法：alexa-auth ，然后登陆获取alexa的授权)。 授权的文件保存在/home/pi/.avs.json。
