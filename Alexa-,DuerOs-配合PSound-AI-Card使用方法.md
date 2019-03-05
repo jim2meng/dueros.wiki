@@ -75,11 +75,11 @@ pi@raspberrypi:~ $ source ~/env/bin/activate                  # 激活虚拟环�
 
 (env) pi@raspberrypi:~ $ python setup.py install                              
 
-(env) pi@raspberrypi:~/avs $ sudo apt install gstreamer1.0
+(env) pi@raspberrypi:~ $ sudo apt-get install libgstreamer1.0*
 
-(env) pi@raspberrypi:~/avs $ sudo apt install gstreamer1.0-plugins-good
+(env) pi@raspberrypi:~ $ sudo apt-get install gstreamer1.0-omx-generic*
 
-(env) pi@raspberrypi:~/avs $ sudo apt install gstreamer1.0-plugins-ugly
+(env) pi@raspberrypi:~/avs $ sudo apt install gstreamer1.0-plugins*
 
 (env) pi@raspberrypi:~/avs $ sudo apt install python-gi gir1.2-gstreamer-1.0
 
