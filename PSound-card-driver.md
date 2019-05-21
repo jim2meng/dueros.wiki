@@ -12,11 +12,15 @@ Note
 
 因为当前的Pi内核目前不支持wm8960编解码器，所以我们需要手动构建。
 
-1. 确保您正在您的Pi上运行最新的Raspbian操作系统（debian 9）。 （更新于2018.06.27），您可以用etcher进行系统烧录
+1. 确保您正在您的Pi上运行最新的Raspbian操作系统（debian 9）。
 
 2. 您可以用 VNC或者PUTTY连接树莓派，但之前请配置好wifi
 
 ## step 3. 驱动下载并安装 运行下面命令
+
+请不要修改树莓派原始的软件源，比如我们国内一些玩家，可能会把源替换成国内的服务器，比如清华的，这样会导致，虽然驱动显示安装成功，
+
+但是，重启后找不到设备的情况，因此在安装驱动前，先换成原始的源，安装成功后，再换国内的。
 
 sudo apt-get upgrade
 
@@ -24,7 +28,7 @@ git clone https://github.com/respeaker/seeed-voicecard.git
 
 cd seeed-voicecard #下载声卡驱动
 
-sudo ./install.sh #安装声卡驱动
+sudo ./install.sh #安装声卡驱动，由于用的是原始源服务器在国外，更新可能会非常慢，请耐心等待，可能需要很长时间。
 
 reboot  #重启
 
@@ -106,4 +110,4 @@ pi@raspberrypi:~ $ virtualenv --system-site-packages  \~/env    #建立虚拟环
 
 pi@raspberrypi:~ $ source ~/env/bin/activate                    #激活虚拟环境
 
-(env) pi@raspberrypi: $ pip install spidev gpiozero             #安装需要的工具包
+(env) pi@raspberrypi: $ pip install spidev gpiozero             #安装需要的工具包,控制灯和按键
