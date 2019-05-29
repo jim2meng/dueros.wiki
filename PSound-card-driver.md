@@ -18,7 +18,9 @@ Note
 
 请不要修改树莓派原始的软件源，比如我们国内一些玩家，可能会把源替换成国内的服务器，比如清华的，这样会导致，虽然驱动显示安装成功，
 
-但是，重启后找不到设备的情况，因此在安装驱动前，先换成原始的源，安装成功后，再换国内的。
+但是，重启后找不到设备的情况.因此如果要用到这个驱动，不能用国内的源，就算安装成功，如果换成国内的，执行sudo apt-get upgrade也会
+
+导致找不到设备。
 
 sudo apt-get upgrade
 
@@ -98,9 +100,9 @@ $ sudo apt install audacity
 
 $ audacity                      // 运行 audacity
 
-# 3. 安装python和虚拟环境
+# 3. 安装python和虚拟环境和按键以及RGB灯的python库
 
-这样是是为了隔离SDK与系统Python包关系。
+安装虚拟环境这样是是为了隔离SDK与系统Python包关系，如果要使用RGB灯，可以先通过sudo raspi-config 使能SPI.
 
 pi@raspberrypi:~ $ sudo apt install python-virtualenv           #安装 python2 虚拟环境工具
 
