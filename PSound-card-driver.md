@@ -22,9 +22,9 @@ Note
 
 导致找不到设备。
 
-sudo apt-get update
+sudo apt-get update  //一定要执行
 
-sudo apt-get upgrade
+sudo apt-get upgrade //一定要执行
 
 git clone https://github.com/respeaker/seeed-voicecard.git
 
