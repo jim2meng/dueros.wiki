@@ -1,6 +1,6 @@
 # PSound card 2-Mics Pi HAT
 #  1. 系统配置与驱动安装
-## step 1. 把PSound Card 2-Mics Pi HAT插入到Raspberry Pi
+## step 1. 把PSound Card 2-Mics Pi HAT插入到Raspberry Pi,驱动只支持 Raspbian系统，如果不是Raspbin系统安装可能导致树莓派无法启动。
 
 把 PSound Card 2-Mics Pi HAT 插入到 Raspberry Pi, 确保插入Raspberry Pi的时候针脚对齐。
 
