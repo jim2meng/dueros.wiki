@@ -7,6 +7,7 @@
 Note
 
 驱动只支持 Raspbian系统，如果不是Raspbin系统安装可能导致树莓派无法启动。
+
 不要在上电的时候，热插拔PSound Card 2-Mics Pi HAT.
 
 ## step 2. 烧录系统，登陆
